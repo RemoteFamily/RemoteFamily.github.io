@@ -15,7 +15,7 @@
 This repository contains the source code for the
 [RemoteFamily](https://remotefamily.github.io/) website.
 
-The main landing page is `index.html`, which links to five individual research project pages covering remote sensing vision-language pretraining, segmentation, geospatial reasoning, agentic workflows, and robust multimodal learning.
+The main landing page is `index.html`, which links to seven individual research project pages covering remote sensing vision-language pretraining, segmentation, geospatial reasoning, agentic workflows, robust multimodal learning, and harness evolution.
 
 ## Projects
 
@@ -26,6 +26,8 @@ The main landing page is `index.html`, which links to five individual research p
 | 3 | **RemoteReasoner**: Towards Unifying Geospatial Reasoning Workflow | [`RemoteReasoner.html`](RemoteReasoner.html) | AAAI 2026 |
 | 4 | **RemoteAgent**: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs | [`RemoteAgent.html`](RemoteAgent.html) | arXiv 2026 |
 | 5 | **RemoteShield**: Enable Robust Multimodal Large Language Models for Earth Observation | [`RemoteShield.html`](RemoteShield.html) | arXiv 2026 |
+| 6 | **RemoteZero**: Geospatial Reasoning with Zero Labels | [`RemoteZero.html`](RemoteZero.html) | arXiv 2026 |
+| 7 | **RemoteEvolver**: Expanding Earth Observation Capabilities through Agent Harness Evolution | [`RemoteEvolver.html`](RemoteEvolver.html) | arXiv 2026 |
 
 ## BibTeX
 
@@ -75,6 +77,23 @@ The main landing page is `index.html`, which links to five individual research p
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   url={https://arxiv.org/abs/2604.17243}
+}
+
+@article{yao2026remotezero,
+  title={RemoteZero: Geospatial Reasoning with Zero Human Annotations},
+  author={Yao, Liang and Liu, Fan and Xu, Shengxiang and Zhang, Chuanyi and Min, Rui and Di, Shimin and Zheng, Yuhui},
+  journal={arXiv preprint arXiv:2605.04451},
+  year={2026}
+}
+
+@misc{xu2026remoteevolver,
+  title={RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution},
+  author={Xu, Shengxiang and Yao, Liang and Chen, Shuyi and Wang, Yishu and Di, Shimin and Liu, Fan and Yao, Bishun and Guo, Hanghui and Liu, Xinyu and Liang, Chengye and Luo, Yuyu and Zhang, Min-Ling},
+  year={2026},
+  eprint={2611.27110},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.27110}
 }
 ```
 

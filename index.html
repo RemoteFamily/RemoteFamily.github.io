@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="Remote Family collects six Earth Observation research project pages: RemoteZero, RemoteReasoner, RemoteShield, RemoteSAM, RemoteAgent, and RemoteCLIP.">
-  <meta name="keywords" content="RemoteFamily, RemoteZero, RemoteReasoner, RemoteShield, RemoteSAM, RemoteAgent, RemoteCLIP, remote sensing, Earth Observation">
+        content="Remote Family collects seven Earth Observation research project pages: RemoteEvolver, RemoteZero, RemoteReasoner, RemoteShield, RemoteSAM, RemoteAgent, and RemoteCLIP.">
+  <meta name="keywords" content="RemoteFamily, RemoteEvolver, RemoteZero, RemoteReasoner, RemoteShield, RemoteSAM, RemoteAgent, RemoteCLIP, remote sensing, Earth Observation">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RemoteFamily</title>
 
@@ -310,6 +310,13 @@
       overflow-wrap: anywhere;
     }
 
+    .project-authors {
+      margin: 0.05rem 0 0.65rem;
+      color: var(--muted);
+      font-size: 0.78rem;
+      line-height: 1.45;
+    }
+
     .project-desc {
       color: var(--muted);
       font-size: 1rem;
@@ -370,6 +377,10 @@
 
     .project-card.zero .project-number {
       background: var(--purple);
+    }
+
+    .project-card.evolver .project-number {
+      background: #25756f;
     }
 
     .family-footer {
@@ -465,7 +476,7 @@
       <p class="family-subtitle">
         A collection of remote sensing foundation-model projects spanning vision-language pretraining,
         segmentation-centered perception, robust multimodal reasoning, unified geospatial reasoning, reasoning with zero
-        labels, and agentic Earth Observation workflows.
+        labels, agentic Earth Observation workflows, and self-evolving agent harnesses.
       </p>
       <div class="hero-actions">
         <a class="button is-light" href="#projects">
@@ -500,6 +511,7 @@
             <span class="project-venue">TGRS 2024</span>
           </div>
           <h3 class="project-title">RemoteCLIP: A Vision Language Foundation Model for Remote Sensing</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Fan Liu, Delong Chen, Zhangqingyun Guan, Xiaocong Zhou, Jiale Zhu, Qiaolin Ye, Liyong Fu, Jun Zhou</em></p>
           <p class="project-desc">
             A vision-language foundation model for remote sensing trained with scaled image-text data and evaluated
             across retrieval, classification, counting, and transfer tasks.
@@ -537,6 +549,7 @@
             <span class="project-venue">MM 2025</span>
           </div>
           <h3 class="project-title">RemoteSAM: Towards Segment Anything for Earth Observation</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Liang Yao, Fan Liu, Delong Chen, Chuanyi Zhang, Yijun Wang, Ziyun Chen, Wei Xu, Shimin Di, Yuhui Zheng</em></p>
           <p class="project-desc">
             A referring segmentation-centered foundation model that unifies classification, detection, segmentation,
             grounding, counting, and captioning through one compact architecture.
@@ -574,6 +587,7 @@
             <span class="project-venue">AAAI 2026</span>
           </div>
           <h3 class="project-title">RemoteReasoner: Towards Unifying Geospatial Reasoning Workflow</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Liang Yao, Fan Liu, Hongbo Lu, Chuanyi Zhang, Rui Min, Shengxiang Xu, Shimin Di, Pai Peng</em></p>
           <p class="project-desc">
             A unified geospatial reasoning workflow that handles region, pixel, and contour reasoning with task
             transformation strategies and reinforcement learning alignment.
@@ -608,9 +622,10 @@
         <div class="project-body">
           <div class="project-meta">
             <span class="project-number">4</span>
-            <span class="project-venue">arXiv 2026</span>
+            <span class="project-venue">TGRS 2026</span>
           </div>
           <h3 class="project-title">RemoteAgent: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Liang Yao, Shengxiang Xu, Fan Liu, Chuanyi Zhang, Bishun Yao, Rui Min, Yongjun Li, Chaoqian Ouyang, Shimin Di, Min-Ling Zhang</em></p>
           <p class="project-desc">
             An agentic EO framework that interprets vague user queries, solves suitable tasks internally, and routes
             dense precision-critical tasks to specialized tools.
@@ -645,9 +660,10 @@
         <div class="project-body">
           <div class="project-meta">
             <span class="project-number">5</span>
-            <span class="project-venue">arXiv 2026</span>
+            <span class="project-venue">AAAI 2027</span>
           </div>
           <h3 class="project-title">RemoteShield: Enable Robust Multimodal Large Language Models for Earth Observation</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Rui Min, Liang Yao, Shiyu Miao, Shengxiang Xu, Yuxuan Liu, Chuanyi Zhang, Shimin Di, Fan Liu</em></p>
           <p class="project-desc">
             A robustness-oriented remote sensing MLLM trained to keep stable outputs under realistic visual degradation
             and human-centric text perturbations.
@@ -682,9 +698,10 @@
         <div class="project-body">
           <div class="project-meta">
             <span class="project-number">6</span>
-            <span class="project-venue">arXiv 2026</span>
+            <span class="project-venue">AAAI 2027</span>
           </div>
           <h3 class="project-title">RemoteZero: Geospatial Reasoning with Zero Labels</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Liang Yao, Fan Liu, Shengxiang Xu, Chuanyi Zhang, Rui Min, Shimin Di, Yuhui Zheng</em></p>
           <p class="project-desc">
             A label-free reinforcement learning framework that turns crop-level semantic verification into intrinsic
             rewards and supports continual self-evolution on unlabeled Earth Observation data.
@@ -704,6 +721,44 @@
               <span>Paper</span>
             </a>
             <a class="button is-light" href="https://github.com/1e12Leon/RemoteZero" target="_blank" rel="noopener noreferrer">
+              <span class="icon"><i class="fab fa-github"></i></span>
+              <span>Code</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card evolver">
+        <div class="project-media">
+          <img src="./static/images/RemoteEvolver/fig2.png"
+               alt="RemoteEvolver framework for evolving tools and reusable agent skills.">
+        </div>
+        <div class="project-body">
+          <div class="project-meta">
+            <span class="project-number">7</span>
+            <span class="project-venue">arXiv 2026</span>
+          </div>
+          <h3 class="project-title">RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution</h3>
+          <p class="project-authors"><strong>Authors</strong>: <em>Shengxiang Xu, Liang Yao, Shuyi Chen, Yishu Wang, Shimin Di, Fan Liu, Bishun Yao, Hanghui Guo, Xinyu Liu, Chengye Liang, Yuyu Luo, Min-Ling Zhang</em></p>
+          <p class="project-desc">
+            A training-free, self-evolving harness that acquires missing specialist tools and consolidates verified
+            workflows into reusable skills while keeping the base model fixed.
+          </p>
+          <div class="tag-row">
+            <span>Agent harness</span>
+            <span>Self-evolution</span>
+            <span>Training-free</span>
+          </div>
+          <div class="project-actions">
+            <a class="button is-dark" href="RemoteEvolver.html">
+              <span class="icon"><i class="fas fa-arrow-right"></i></span>
+              <span>View Page</span>
+            </a>
+            <a class="button is-light" href="https://arxiv.org/abs/2611.27110">
+              <span class="icon"><i class="fas fa-file-pdf"></i></span>
+              <span>Paper</span>
+            </a>
+            <a class="button is-light" href="https://github.com/XuShengXianggg/RemoteEvolver" target="_blank" rel="noopener noreferrer">
               <span class="icon"><i class="fab fa-github"></i></span>
               <span>Code</span>
             </a>

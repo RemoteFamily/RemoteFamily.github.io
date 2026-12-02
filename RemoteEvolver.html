@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="RemoteEvolver is a training-free harness evolution framework that expands Earth Observation agents through on-demand tool acquisition and reusable skills.">
+  <meta name="keywords" content="RemoteEvolver, Earth Observation, remote sensing, agent harness, tool evolution, agent skills">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RemoteEvolver</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/logo.jpg">
+
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar is-white" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="#top">RemoteEvolver</a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-end">
+      <a class="navbar-item" href="#abstract">Abstract</a>
+      <a class="navbar-item" href="#Architecture">Architecture</a>
+      <a class="navbar-item" href="#contributions">Contributions</a>
+      <a class="navbar-item" href="#results">Results</a>
+      <a class="navbar-item" href="#BibTeX">BibTeX</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-1 publication-title">RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution</h1>
+      <p class="subtitle is-4 venue">arXiv 2026</p>
+
+      <div class="is-size-5 publication-authors">
+        <span class="author-block">Shengxiang Xu<sup>1,3,*</sup>,</span>
+        <span class="author-block">Liang Yao<sup>2,*</sup>,</span>
+        <span class="author-block">Shuyi Chen<sup>2</sup>,</span>
+        <span class="author-block">Yishu Wang<sup>1</sup>,</span>
+        <span class="author-block">Shimin Di<sup>1,&dagger;</sup>,</span>
+        <span class="author-block">Fan Liu<sup>2,&dagger;</sup>,</span>
+        <span class="author-block">Bishun Yao<sup>2</sup>,</span>
+        <span class="author-block">Hanghui Guo<sup>1</sup>,</span>
+        <span class="author-block">Xinyu Liu<sup>3</sup>,</span>
+        <span class="author-block">Chengye Liang<sup>1</sup>,</span>
+        <span class="author-block">Yuyu Luo<sup>3</sup>,</span>
+        <span class="author-block">Min-Ling Zhang<sup>1</sup></span>
+      </div>
+
+      <div class="is-size-5 publication-authors affiliations">
+        <span class="author-block"><sup>1</sup>Southeast University</span>
+        <span class="author-block"><sup>2</sup>Hohai University</span>
+        <span class="author-block"><sup>3</sup>The Hong Kong University of Science and Technology (Guangzhou)</span>
+      </div>
+
+      <p class="publication-note">* Equal contribution. &dagger; Corresponding authors.</p>
+
+      <div class="publication-links">
+        <span class="link-block">
+          <a href="./static/remoteevolver_paper.pdf" class="external-link button is-normal is-rounded is-dark">
+            <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
+          </a>
+        </span>
+        <span class="link-block">
+          <a href="https://github.com/XuShengXianggg/RemoteEvolver" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
+            <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+          </a>
+        </span>
+        <span class="link-block">
+          <a href="https://arxiv.org/abs/2611.27110" target="_blank" rel="noopener noreferrer" class="external-link button is-normal is-rounded is-dark">
+            <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span>
+          </a>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section compact-section" id="abstract">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">Abstract</h2>
+    <div class="content abstract-text">
+      <p>
+        We are interested in developing a continually self-improving remote sensing agentic system. It should identify
+        and address its capability gaps, retaining the resulting improvements to enhance performance on subsequent
+        tasks. However, existing systems typically rely on fixed toolsets and confine their experience accumulation to
+        re-orchestrating predefined capabilities, constraining both capability expansion and the transfer of
+        improvements across tasks. As the infrastructure for agentic systems, the harness manages tools and workflow
+        knowledge as editable, persistent resources outside the base model. These resources can therefore be updated
+        and reused across tasks without additional post-training. Based on these observations, we propose RemoteEvolver,
+        an external harness for remote sensing agents that drives tool and workflow evolution through execution
+        feedback. With the base model parameters fixed, RemoteEvolver acquires missing specialized tools on demand and
+        distills verified successful execution experience from individual tasks into agent skills that can be reused
+        across tasks. The acquired tools and accumulated skills jointly support planning and execution on subsequent
+        tasks. Experiments on Earth-Bench and OpenEarthAgent-Bench show that RemoteEvolver achieves average accuracy
+        gains of 8.18 and 23.86 percentage points over its initial state when tools are fully available and partially
+        missing, respectively. Under the same settings, it also outperforms state-of-the-art methods by an average of
+        6.77 and 17.10 percentage points, respectively.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section compact-section" id="Motivation">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">📚Motivation</h2>
+    <div class="content overview-text">
+      <p>
+        Motivation of RemoteEvolver. Top: Remote sensing agents encounter unbridgeable capability gaps when required specialized tools are missing from their predefined toolsets. Bottom: Comparison of existing remote sensing agent evolution paradigms.
+      </p>
+    </div>
+    <figure class="paper-figure">
+      <img src="./static/images/RemoteEvolver/fig1.png">
+    </figure>
+  </div>
+</section>
+
+<section class="section compact-section" id="Architecture">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">Architecture</h2>
+    <figure class="paper-figure">
+      <img src="./static/images/RemoteEvolver/fig2.png" alt="RemoteEvolver architecture showing tool acquisition and reusable workflow skills.">
+      <figcaption>Overview of RemoteEvolver. When a task exposes a capability gap, the tool evolution module searches for, configures, deploys, and registers suitable external tools. Verified successful workflows are distilled into reusable procedural skills for later tasks.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section compact-section" id="contributions">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">🏆Contributions</h2>
+    <div class="content">
+      <ul class="highlight-list">
+        <li>We introduce a harness-centric self-evolution paradigm for Earth observation agents, enabling continual capability growth without updating the base model parameters.</li>
+        <li>We propose RemoteEvolver, a practical framework that enables the agentic system to incorporate emerging specialized models into agent systems and build upon accumulated task experience across tasks.</li>
+        <li>Extensive evaluations demonstrate that RemoteEvolver significantly outperforms state-of-the-art methods under both complete and constrained tool settings.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section compact-section" id="results">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">Main Results</h2>
+    <div class="content abstract-text">
+      <p>
+        RemoteEvolver is evaluated on Earth-Bench and OpenEarthAgent-Bench under settings where tools are fully
+        available or partially missing. It improves average accuracy over its initial state by 8.18 and 23.86
+        percentage points, respectively, and exceeds state-of-the-art methods by 6.77 and 17.10 points in those
+        settings. The gains are especially large when specialized tools are unavailable at the start.
+      </p>
+    </div>
+    <div id="main-results-carousel" class="carousel results-carousel">
+      <div class="item"><div class="result-frame"><img src="./static/images/RemoteEvolver/fig4.png" alt="Generalization across foundation models on Earth-Bench under missing tools."></div><p class="carousel-caption">Generality across foundation models on Earth-Bench under missing tools. All runs use full RemoteEvolver with identical settings except for the base model.</p></div>
+      <div class="item"><div class="result-frame"><img src="./static/images/RemoteEvolver/tab1.png" alt="RemoteEvolver comparison with baseline agents on both benchmarks."></div><p class="carousel-caption">Comparison of task accuracy (%, ↑) on Earth-Bench (EB) and OpenEarthAgent-Bench (OEAB) under available and missing tools. * denotes the initial system before evolution. Best and second-best results are highlighted. Values in parentheses indicate the accuracy improvements achieved by evolution.</p></div>
+      <div class="item"><div class="result-frame"><img src="./static/images/RemoteEvolver/tab2.png" alt="Ablation of tool evolution and skill evolution."></div><p class="carousel-caption">Ablation study of tool and skill evolution mechanisms under different tool conditions. Tool evolution is naturally disabled under the Tool-Available setting. ∆Acc denotes the accuracy gain over the initial system without any evolution.</p></div>
+      <div class="item"><div class="result-frame"><img src="./static/images/RemoteEvolver/fig3.png" alt="Performance metrics across harness evolution rounds."></div><p class="carousel-caption">Evolution trends of RemoteEvolver with full evolution (Top) and tool evolution (Bottom) when tools are partially missing on Earth-Bench and OpenEarthAgent-Bench, respectively.</p></div>
+      <div class="item"><div class="result-frame"><img src="./static/images/RemoteEvolver/fig7.png" alt="Accuracy versus token cost on two Earth observation agent benchmarks."></div><p class="carousel-caption">System efficiency and Pareto front analysis of remote sensing agents. The scatter plots compare the test accuracy against the token consumption (in thousands) during the testing phase</p></div>
+    </div>
+    <style>
+      #main-results-carousel .result-frame {
+        height: 470px;
+        padding: 0.75rem;
+      }
+      #main-results-carousel .item {
+        height: 580px;
+      }
+      #main-results-carousel .carousel-caption {
+        height: 110px;
+        padding: 0.75rem 1.25rem;
+      }
+    </style>
+  </div>
+</section>
+
+<section class="section compact-section" id="qualitative">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 section-title">Qualitative Results</h2>
+    <div class="content overview-text">
+      <p>
+        These cases illustrate how the evolving harness combines tool acquisition with reusable skills. Without the
+        required tool or an applicable skill, the agent fails to complete the requested analysis. After acquiring
+        RemoteSAM or retrieving a verified workflow skill, it can produce the requested masks and compare aligned
+        results across images.
+      </p>
+    </div>
+    <figure class="paper-figure">
+      <img src="./static/images/RemoteEvolver/fig8.png" alt="Qualitative examples of RemoteEvolver acquiring tools and reusing skills to solve Earth observation tasks.">
+      <figcaption>Examples of RemoteEvolver's execution trajectories. (a) Without vs. with tool evolution for mapping lake boundary shrinkage. The agent autonomously acquires RemoteSAM to replace inadequate OpenCV threshold segmentation. (b) Without vs. with skill evolution for tracking building contour changes. The agent retrieves historical skills to align images before comparing masks.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section compact-section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-3 section-title">BibTeX</h2>
+    <pre><code>@misc{xu2026remoteevolver,
+  title={RemoteEvolver: Expanding Earth Observation Capabilities through Agent Harness Evolution},
+  author={Xu, Shengxiang and Yao, Liang and Chen, Shuyi and Wang, Yishu and Di, Shimin and Liu, Fan and Yao, Bishun and Guo, Hanghui and Liu, Xinyu and Liang, Chengye and Luo, Yuyu and Zhang, Min-Ling},
+  year={2026},
+  eprint={2611.27110},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.27110}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>
+        This website is adapted from <a href="https://nerfies.github.io">Nerfies</a>,
+        licensed under a <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
