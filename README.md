@@ -24,9 +24,9 @@ The main landing page is `index.html`, which links to seven individual research 
 | 1 | **RemoteCLIP**: A Vision Language Foundation Model for Remote Sensing | [`RemoteCLIP.html`](RemoteCLIP.html) | TGRS 2024 |
 | 2 | **RemoteSAM**: Towards Segment Anything for Earth Observation | [`RemoteSAM.html`](RemoteSAM.html) | MM 2025 |
 | 3 | **RemoteReasoner**: Towards Unifying Geospatial Reasoning Workflow | [`RemoteReasoner.html`](RemoteReasoner.html) | AAAI 2026 |
-| 4 | **RemoteAgent**: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs | [`RemoteAgent.html`](RemoteAgent.html) | arXiv 2026 |
-| 5 | **RemoteShield**: Enable Robust Multimodal Large Language Models for Earth Observation | [`RemoteShield.html`](RemoteShield.html) | arXiv 2026 |
-| 6 | **RemoteZero**: Geospatial Reasoning with Zero Labels | [`RemoteZero.html`](RemoteZero.html) | arXiv 2026 |
+| 4 | **RemoteAgent**: Bridging Vague Human Intents and Earth Observation with RL-based Agentic MLLMs | [`RemoteAgent.html`](RemoteAgent.html) | TGRS 2026 |
+| 5 | **RemoteShield**: Enable Robust Multimodal Large Language Models for Earth Observation | [`RemoteShield.html`](RemoteShield.html) | AAAI 2027 |
+| 6 | **RemoteZero**: Geospatial Reasoning with Zero Labels | [`RemoteZero.html`](RemoteZero.html) | AAAI 2027 |
 | 7 | **RemoteEvolver**: Expanding Earth Observation Capabilities through Agent Harness Evolution | [`RemoteEvolver.html`](RemoteEvolver.html) | arXiv 2026 |
 
 ## BibTeX
